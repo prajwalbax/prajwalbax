@@ -1,17 +1,14 @@
-<h1>Prajwal Bax</h1>
+<img src="./assets/banner.svg" width="100%" alt="Prajwal Bax · Applied AI Engineer · LLM systems, evaluation and inference" />
 
-<p><strong>Applied AI Engineer</strong> · LLM systems, evaluation and inference<br/>
-Rapid Prototyping, Consilio Labs · IEEE Best Paper Award</p>
+```yaml
+role:      Applied AI Engineer @ Consilio Labs (Rapid Prototyping)
+focus:     LLM systems · evaluation · inference
+building:  an LLM inference engine (batching, KV cache, quantization)
+shipping:  AI Astras, a platform of small independent AI tools
+research:  IEEE Best Paper Award · multimodal medical AI
+```
 
-I turn research prototypes into production systems: LLM pipelines with evaluation built in, model benchmarking, and synthetic data generation at scale. Right now I'm going deep on **LLM inference**, making models serve faster and cheaper.
-
----
-
-### Currently
-
-**Inference engine** · building a small LLM serving engine, measuring throughput and latency as I add batching, KV caching and quantization<br/>
-**Open source** · contributing to LLM inference and serving projects<br/>
-**AI Astras** · a platform of small, independent AI tools
+I turn research prototypes into production systems: LLM pipelines with evaluation built in, model benchmarking, and synthetic data generation at scale.
 
 ### Selected work
 
@@ -30,13 +27,13 @@ I turn research prototypes into production systems: LLM pipelines with evaluatio
 
 ### Stack
 
-![Python](https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-1f2328?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-1f2328?style=flat-square&logo=tensorflow&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1f2328?style=flat-square&logo=huggingface&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1f2328?style=flat-square&logo=langchain&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-1f2328?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1f2328?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-1f2328?style=flat-square&logo=linux&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-1f2328?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust%20%28learning%29-1f2328?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=22d3ee)
+![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=for-the-badge&logo=pytorch&logoColor=22d3ee)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-161b22?style=for-the-badge&logo=tensorflow&logoColor=22d3ee)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-161b22?style=for-the-badge&logo=huggingface&logoColor=22d3ee)
+![LangGraph](https://img.shields.io/badge/LangGraph-161b22?style=for-the-badge&logo=langchain&logoColor=22d3ee)
+![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=for-the-badge&logo=fastapi&logoColor=22d3ee)
+![Docker](https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=22d3ee)
+![Linux](https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=22d3ee)
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=22d3ee)
+![Rust](https://img.shields.io/badge/Rust-161b22?style=for-the-badge&logo=rust&logoColor=22d3ee)
