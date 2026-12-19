@@ -12,7 +12,7 @@ I work on the rapid prototyping team at **Consilio Labs**, building research pro
 ### What I've built
 - **LLM pipelines with evaluation built in** — context management, quality gates and evaluation ledgers for long-running document generation
 - **OCR benchmarking** — compared document OCR models across datasets and output formats
-- **Agents** — paper implementation, fundamental equity analysis, and finance workflow agents
+- **Agents** — fundamental equity analysis, multi-agent stock credibility analysis with LangGraph, and an LLM research assistant
 
 ### Research
 - 🏆 **IEEE Best Paper Award** — plant disease detection with fine-tuned transfer learning
