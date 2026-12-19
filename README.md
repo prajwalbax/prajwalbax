@@ -1,53 +1,42 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Prajwal%20Bax&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Applied%20AI%20Engineer%20%C2%B7%20LLM%20Systems%20%C2%B7%20Inference&descAlignY=58&descSize=16" width="100%" alt="Prajwal Bax" />
+<h1>Prajwal Bax</h1>
 
-<p align="center">
-<a href="https://github.com/prajwalbax"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Building+LLM+systems+that+work+at+scale;Making+models+run+fast+and+cheap;IEEE+Best+Paper+Award+winner;Currently+building+an+LLM+inference+engine" alt="Typing intro" /></a>
-</p>
+<p><strong>Applied AI Engineer</strong> · LLM systems, evaluation and inference<br/>
+Rapid Prototyping, Consilio Labs · IEEE Best Paper Award</p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/Consilio%20Labs-Rapid%20Prototyping-0A66C2?style=for-the-badge" alt="Consilio Labs" />
-<img src="https://img.shields.io/badge/IEEE-Best%20Paper%20Award-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE Best Paper Award" />
-<img src="https://img.shields.io/badge/Focus-LLM%20Inference-FF6F00?style=for-the-badge" alt="Focus: LLM inference" />
-</p>
+I turn research prototypes into production systems: LLM pipelines with evaluation built in, model benchmarking, and synthetic data generation at scale. Right now I'm going deep on **LLM inference**, making models serve faster and cheaper.
 
-## 🧠 About me
+---
 
-I'm an **applied AI engineer** on the rapid prototyping team at **Consilio Labs**, turning research prototypes into real systems: LLM pipelines, evaluation and benchmarking, and synthetic data generation at scale.
+### Currently
 
-Right now I'm going deep on **LLM inference**: how to make models serve faster and cheaper.
+**Inference engine** · building a small LLM serving engine, measuring throughput and latency as I add batching, KV caching and quantization<br/>
+**Open source** · contributing to LLM inference and serving projects<br/>
+**AI Astras** · a platform of small, independent AI tools
 
-## 🚀 Now
+### Selected work
 
-- ⚡ **Inference engine** — building a small LLM serving engine and tracking throughput and latency as I add batching, KV caching and quantization
-- 🌍 **Open source** — contributing to LLM inference and serving projects
-- 🛠️ **AI Astras** — a platform of small, independent AI tools for everyday users
+| | |
+|:--|:--|
+| [**Cerver**](https://github.com/prajwalbax/Cerver-multimodal-AI-for-early-detection-of-Cervical-Cancer) | Multimodal fusion of cytology images and clinical records for early cervical cancer detection, with Grad-CAM explainability. <br/><sub>PyTorch · Swin Transformer · TabPFN · Gradio</sub> |
+| [**Ragi Disease Detection**](https://github.com/prajwalbax/Ragi-Plant-Disease-Detection-AI) | Leaf disease diagnosis with advisories in English and Kannada. [Live demo →](https://ragi-plant-disease-detection-ai.vercel.app) <br/><sub>TensorFlow Lite · FastAPI · Next.js</sub> |
+| [**Fundamental Agent**](https://github.com/prajwalbax/fundamental-agent) | Answers eleven fundamental-analysis questions about a listed company. Every figure is computed in code; the LLM only narrates. <br/><sub>Python · yfinance · Ollama</sub> |
+| [**Stock Credibility AI**](https://github.com/prajwalbax/stock-credibility-ai) | Multi-agent analyst committee: technical, sentiment and fundamental agents reconciled by an arbiter. <br/><sub>LangGraph · LangChain · FastAPI</sub> |
+| [**Typing…**](https://github.com/prajwalbax/typing) | Browser extension for chatting with ChatGPT and Claude in message bursts, the way you text. <br/><sub>TypeScript · WXT</sub> |
 
-## 🏗️ Featured projects
+### Research
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🩺 [**Cerver**](https://github.com/prajwalbax/Cerver-multimodal-AI-for-early-detection-of-Cervical-Cancer) | Multimodal fusion of cytology images and clinical records for early cervical cancer detection, with Grad-CAM | PyTorch · Swin · TabPFN · Gradio |
-| 🌾 [**Ragi Disease Detection**](https://github.com/prajwalbax/Ragi-Plant-Disease-Detection-AI) | Leaf disease diagnosis with advice in English and Kannada. [Live demo](https://ragi-plant-disease-detection-ai.vercel.app) | TFLite · FastAPI · Next.js |
-| 📈 [**Fundamental Agent**](https://github.com/prajwalbax/fundamental-agent) | Answers eleven fundamental-analysis questions about a company; the LLM never invents a number | Python · yfinance · Ollama |
-| 🕸️ [**Stock Credibility AI**](https://github.com/prajwalbax/stock-credibility-ai) | Multi-agent analyst committee: technical, sentiment and fundamental agents with an arbiter | LangGraph · FastAPI |
-| 💬 [**Typing...**](https://github.com/prajwalbax/typing) | Browser extension to chat with ChatGPT and Claude in WhatsApp-style bursts | TypeScript · WXT |
+**IEEE Best Paper Award** · Plant disease detection with fine-tuned transfer learning<br/>
+**Published** · Multimodal AI for early cervical cancer detection
 
-## 🏆 Research
+### Stack
 
-- **IEEE Best Paper Award** — plant disease detection with fine-tuned transfer learning
-- **Multimodal AI for early cervical cancer detection** — fusing medical images with patient report data
-
-## 🧰 Tech stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,docker,linux,git,rust,ts,nextjs&perline=10" alt="Tech stack" />
-</p>
-
-## 📊 GitHub stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=prajwalbax&show_icons=true&hide_border=true&theme=tokyonight" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prajwalbax&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Top languages" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
+![Python](https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-1f2328?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-1f2328?style=flat-square&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1f2328?style=flat-square&logo=huggingface&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1f2328?style=flat-square&logo=langchain&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1f2328?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1f2328?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-1f2328?style=flat-square&logo=linux&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-1f2328?style=flat-square&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust%20%28learning%29-1f2328?style=flat-square&logo=rust&logoColor=white)
