@@ -1,30 +1,22 @@
-# Prajwal Bax
+# Hi, I'm Prajwal 👋
 
-AI Engineer focused on Agentic AI and AI Systems.
+**Applied AI engineer** building LLM systems that work at scale, and learning to make them run fast and cheap.
 
-I build and contribute to production-oriented AI systems,
-with a focus on agent orchestration, LLM tooling,
-evaluation, RAG, and inference infrastructure.
+I work on the rapid prototyping team at **Consilio Labs**, building research prototypes that turn into real systems: LLM pipelines, evaluation and benchmarking, and synthetic data generation.
 
-## Current Focus
+### What I'm working on
+- **LLM inference** — building a small inference engine and tracking throughput and latency as I optimise it (batching, KV caching, quantization)
+- **Open source** — contributing to LLM inference and serving projects
+- **AI Astras** — a platform of small, independent AI tools for everyday users
 
-- Agentic AI engineering
-- LLM systems
-- AI evaluation
-- Open-source AI infrastructure
-- Production ML/AI
+### What I've built
+- **LLM pipelines with evaluation built in** — context management, quality gates and evaluation ledgers for long-running document generation
+- **OCR benchmarking** — compared document OCR models across datasets and output formats
+- **Agents** — paper implementation, fundamental equity analysis, and finance workflow agents
 
-## Open Source
+### Research
+- 🏆 **IEEE Best Paper Award** — plant disease detection with fine-tuned transfer learning
+- **Multimodal AI for early cervical cancer detection** — combining medical images with patient report data
 
-Currently contributing to open-source AI projects,
-with a focus on meaningful engineering contributions,
-bug fixes, performance, testing, and core features.
-
-## Research
-
-Interested in the intersection of:
-AI agents × AI systems × research engineering
-
-## Tech
-
-Python • PyTorch • FastAPI • Docker • Git • Linux
+### Stack
+Python · PyTorch · FastAPI · LangChain · Docker · Linux · Git · learning Rust
